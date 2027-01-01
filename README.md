@@ -8,6 +8,8 @@
   Flutter Developer &nbsp;·&nbsp; Mobile Engineer &nbsp;·&nbsp; Kolkata, India
 </p>
 
+<p>HAPPY NEW YEAR - 2027!</p>
+
 <p align="center">
   <a href="https://www.linkedin.com/in/rohanbari" target="_blank" rel="noopener">
     <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-rohanbari-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
